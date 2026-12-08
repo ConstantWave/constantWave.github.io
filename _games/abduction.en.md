@@ -19,7 +19,7 @@ screenshots:
     - /images/abduction/03_submarine.png
     - /images/abduction/04_rainy.png
 googleplay: "#"
-appstore: "#"
+appstore: https://apps.apple.com/us/app/the-abduction-of-oscar-z/id6739205736
 steamstore: https://store.steampowered.com/app/4446340/The_Abduction_of_Oscar_Z/
 email: info@constantwave.tech
 lang: en
