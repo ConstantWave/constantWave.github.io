@@ -11,6 +11,11 @@ header:
     research: "Investigación"
     contact: "Contacto y Soporte"
 
+home:
+  featured:
+    appstore: "Descárgalo en el App Store"
+    wishlist_steam: "Añadir a deseados en Steam"
+
 game:
   screenshots: "Así es como se ve el juego"
   stores: "Descárgalo ahora en las tiendas"

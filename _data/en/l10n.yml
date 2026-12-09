@@ -11,6 +11,11 @@ header:
     research: "Research"
     contact: "Contact & Support"
 
+home:
+  featured:
+    appstore: "Download on the App Store"
+    wishlist_steam: "Wishlist on Steam"
+
 game:
   screenshots: "This is how the game looks like"
   stores: "Download now on the stores"

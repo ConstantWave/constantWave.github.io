@@ -10,12 +10,24 @@
       <ul class="platforms">
         {% if game.googleplay %}
         <li>
+          {% if game.googleplay == "#" %}
           <img src="{{site.baseurl | append: '/'}}images/platforms/android.svg" alt="Android">
+          {% else %}
+          <a href="{{ game.googleplay }}" target="_blank" rel="noopener noreferrer" title="Google Play">
+            <img src="{{site.baseurl | append: '/'}}images/platforms/android.svg" alt="Android">
+          </a>
+          {% endif %}
         </li>
         {% endif %}
         {% if game.appstore %}
         <li>
+          {% if game.appstore == "#" %}
           <img src="{{site.baseurl | append: '/'}}images/platforms/apple.svg" alt="iOS">
+          {% else %}
+          <a href="{{ game.appstore }}" target="_blank" rel="noopener noreferrer" title="App Store">
+            <img src="{{site.baseurl | append: '/'}}images/platforms/apple.svg" alt="iOS">
+          </a>
+          {% endif %}
         </li>
         {% endif %}
         {% if game.steamstore %}

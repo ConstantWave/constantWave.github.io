@@ -3,7 +3,7 @@ layout: game
 permalink: /games/abduction
 name: "The Abduction of Oscar Z"
 order: 5
-featured: Coming this Quarter
+featured: Out now on iOS
 status: coming-soon
 style: Arcade · Platform
 card: /images/abduction/abduction-card@512.png

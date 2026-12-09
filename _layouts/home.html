@@ -8,14 +8,37 @@ layout: default
       <div class="home-hero-content">
         {%- assign featured_game = site.games | where_exp: "game", "game.featured" | first -%}
         {% if featured_game %}
+        {%- assign l10n = site.data[site.active_lang].l10n.home.featured -%}
+        {%- assign show_appstore = false -%}
+        {%- if featured_game.appstore and featured_game.appstore != "#" -%}
+        {%- assign show_appstore = true -%}
+        {%- endif -%}
+        {%- assign show_wishlist = false -%}
+        {%- if featured_game.status == "coming-soon" and featured_game.steamstore and featured_game.steamstore != "#" -%}
+        {%- assign show_wishlist = true -%}
+        {%- endif %}
         <div class="featured-game">
           <h3>{{ featured_game.featured }}</h3>
-          <a href="{{ featured_game.url }}">{{ featured_game.name }}</a>
-          {% if featured_game.status == "coming-soon" and featured_game.steamstore and featured_game.steamstore != "#" %}
-          <a class="wishlist-steam" href="{{ featured_game.steamstore }}" target="_blank" rel="noopener noreferrer">
-            <img src="{{ site.baseurl | append: '/' }}images/platforms/steam.svg" alt="" aria-hidden="true">
-            Wishlist on Steam
+          <a class="featured-game-title" href="{{ featured_game.url }}">
+            {% if featured_game.icon %}
+            <img src="{{ site.baseurl | append: featured_game.icon }}" alt="" aria-hidden="true">
+            {% endif %}
+            <span>{{ featured_game.name }}</span>
           </a>
+          {% if show_appstore or show_wishlist %}
+          <div class="featured-game-stores">
+            {% if show_appstore %}
+            <a class="appstore-badge" href="{{ featured_game.appstore }}" target="_blank" rel="noopener noreferrer">
+              <img src="{{ site.baseurl | append: '/' }}images/appstore.svg" alt="{{ l10n.appstore }}">
+            </a>
+            {% endif %}
+            {% if show_wishlist %}
+            <a class="wishlist-steam" href="{{ featured_game.steamstore }}" target="_blank" rel="noopener noreferrer">
+              <img src="{{ site.baseurl | append: '/' }}images/platforms/steam.svg" alt="" aria-hidden="true">
+              {{ l10n.wishlist_steam }}
+            </a>
+            {% endif %}
+          </div>
           {% endif %}
           <span>{{ featured_game.style }}</span>
         </div>
