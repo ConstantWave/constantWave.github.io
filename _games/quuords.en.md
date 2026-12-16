@@ -7,18 +7,26 @@ status: published
 card: /images/quuords/quuords-card.png
 icon: /images/quuords/quuords-icon@256.png
 banner: /images/quuords/quuords-banner.png
-subtitle: A competitive word-search game with solo and versus modes.
-description: A fast-paced word search where speed matters as much as vocabulary.
+subtitle: Sharpen your mind
+description: Reveal famous phrases word by word, and test your speed in 60-second online duels.
 screenshots:
   mobile_portrait:
-    - /images/quuords/en/00_home.png
     - /images/quuords/en/01_level.png
     - /images/quuords/en/02_match.png
+    - /images/quuords/en/03_final.png
+    - /images/quuords/en/04_completed.png
+    - /images/quuords/en/05_categories.png
+    - /images/quuords/en/06_won.png
 appstore: https://apps.apple.com/us/app/quuords/id6737609238
 email: info@constantwave.tech
 lang: en
 page_id: quuords
 ---
-**Quuords** is an exciting word search game that offers both solo and online competitive modes. Dive into a world of letters and challenge yourself to find hidden words in a grid of jumbled characters. 
+**Quuords** is a word game where you reveal famous phrases, word by word.
 
-Whether you prefer to play alone and beat your own high scores or compete against friends and players from around the globe, **Quuords** has something for everyone. Engage in thrilling head-to-head matches, climb the leaderboards, and prove your word-finding prowess. Challenge your friends, sharpen your mind, and become a word search champion with **Quuords**!
+- **Hidden phrases:** every level hides movie quotes, sayings, song titles… Drag your finger across the board of letters to find their words in the right order. You have three lives, and the clock is ticking.
+- **15 categories, 150 levels:** song titles, sayings, exquisite foods, movie quotes, literature, scary things and more. Complete categories to open new ones.
+- **Online duels:** take on an opponent in 60-second matches: you both look for the same word on boards that keep changing. Whoever scores the most letters wins.
+- **In five languages:** English, Spanish, Italian, French and Portuguese.
+
+Sharpen your mind with **Quuords**.

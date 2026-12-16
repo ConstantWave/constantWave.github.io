@@ -7,18 +7,26 @@ status: published
 card: /images/quuords/quuords-card.png
 icon: /images/quuords/quuords-icon@256.png
 banner: /images/quuords/quuords-banner.png
-subtitle: A competitive word-search game with solo and versus modes.
-description: "Una búsqueda de palabras rápida donde la velocidad es tan importante como el vocabulario."
+subtitle: Agudiza tu mente
+description: "Descubre frases célebres palabra a palabra y mide tu rapidez en duelos en línea de 60 segundos."
 screenshots:
   mobile_portrait:
-    - /images/quuords/es/00_home.png
     - /images/quuords/es/01_level.png
     - /images/quuords/es/02_match.png
+    - /images/quuords/es/03_final.png
+    - /images/quuords/es/04_completed.png
+    - /images/quuords/es/05_categories.png
+    - /images/quuords/es/06_won.png
 appstore: https://apps.apple.com/us/app/quuords/id6737609238
 email: info@constantwave.tech
 lang: es
 page_id: quuords
 ---
-**Quuords** es un emocionante juego de búsqueda de palabras que ofrece modos tanto en solitario como competitivos en línea. Sumérgete en un mundo de letras y desafíate a ti mismo para encontrar palabras ocultas en una cuadrícula de caracteres revueltos. 
+**Quuords** es un juego de palabras en el que descubres frases célebres palabra a palabra.
 
-Si prefieres jugar solo y batir tus propios récords o competir contra amigos y jugadores de todo el mundo, **Quuords** tiene algo para todos. Participa en emocionantes enfrentamientos cara a cara, sube en las tablas de clasificación y demuestra tu destreza para encontrar palabras. Desafía a tus amigos, agudiza tu mente y conviértete en un campeón de búsqueda de palabras con **Quuords**!
+- **Frases escondidas:** cada nivel esconde citas de películas, refranes, títulos de canciones… Arrastra el dedo por el tablero de letras para encontrar sus palabras en el orden correcto. Tienes tres vidas, y el reloj corre.
+- **15 categorías, 150 niveles:** títulos de canciones, refranes, frases de padres, frases de películas, literatura, cosas que dan miedo y mucho más. Completa categorías para abrir otras nuevas.
+- **Duelos en línea:** enfréntate a un rival en partidas de 60 segundos: los dos buscáis la misma palabra en tableros que no paran de cambiar. Gana quien más letras sume.
+- **En cinco idiomas:** español, inglés, italiano, francés y portugués.
+
+Agudiza tu mente con **Quuords**.
