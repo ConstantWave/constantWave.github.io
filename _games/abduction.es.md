@@ -13,11 +13,13 @@ subtitle: "Un clásico de culto de plataformas arcade, renacido para las platafo
 description: "Un plataformas arcade rápido y frenético, con pura energía retro y un toque moderno."
 screenshots:
   mobile_landscape:
-    - /images/abduction/00_intro-en.png
-    - /images/abduction/01_menu-es.png
-    - /images/abduction/02_level.png
-    - /images/abduction/03_submarine.png
-    - /images/abduction/04_rainy.png
+    - /images/abduction/01_alien-chase.png
+    - /images/abduction/02_slide.png
+    - /images/abduction/03_deep-sea.png
+    - /images/abduction/04_alien-lab.png
+    - /images/abduction/05_comic-es.png
+    - /images/abduction/06_rainbow.png
+    - /images/abduction/07_planets.png
 googleplay: https://play.google.com/store/apps/details?id=tech.constantwave.abduction
 appstore: https://apps.apple.com/us/app/the-abduction-of-oscar-z/id6739205736
 steamstore: https://store.steampowered.com/app/4446340/The_Abduction_of_Oscar_Z/
