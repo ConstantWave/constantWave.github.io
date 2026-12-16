@@ -13,6 +13,7 @@ header:
 
 home:
   featured:
+    googleplay: "Get it on Google Play"
     appstore: "Download on the App Store"
     wishlist_steam: "Wishlist on Steam"
 

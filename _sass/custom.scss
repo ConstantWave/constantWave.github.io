@@ -210,8 +210,9 @@ a[disabled] {
     margin: 16px 0;
   }
 
-  // Apple's minimum on-screen badge height is 40px; the Steam button matches it.
-  .appstore-badge {
+  // Apple's minimum on-screen badge height is 40px; Google Play's badge and
+  // the Steam button match it (Google asks for its badge to be no smaller).
+  .store-badge {
     display: block;
     line-height: 0;
     transition: filter 0.15s ease;

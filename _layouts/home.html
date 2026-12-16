@@ -9,6 +9,10 @@ layout: default
         {%- assign featured_game = site.games | where_exp: "game", "game.featured" | first -%}
         {% if featured_game %}
         {%- assign l10n = site.data[site.active_lang].l10n.home.featured -%}
+        {%- assign show_googleplay = false -%}
+        {%- if featured_game.googleplay and featured_game.googleplay != "#" -%}
+        {%- assign show_googleplay = true -%}
+        {%- endif -%}
         {%- assign show_appstore = false -%}
         {%- if featured_game.appstore and featured_game.appstore != "#" -%}
         {%- assign show_appstore = true -%}
@@ -25,10 +29,15 @@ layout: default
             {% endif %}
             <span>{{ featured_game.name }}</span>
           </a>
-          {% if show_appstore or show_wishlist %}
+          {% if show_googleplay or show_appstore or show_wishlist %}
           <div class="featured-game-stores">
+            {% if show_googleplay %}
+            <a class="store-badge" href="{{ featured_game.googleplay }}" target="_blank" rel="noopener noreferrer">
+              <img src="{{ site.baseurl | append: '/' }}images/googleplay.svg" alt="{{ l10n.googleplay }}">
+            </a>
+            {% endif %}
             {% if show_appstore %}
-            <a class="appstore-badge" href="{{ featured_game.appstore }}" target="_blank" rel="noopener noreferrer">
+            <a class="store-badge" href="{{ featured_game.appstore }}" target="_blank" rel="noopener noreferrer">
               <img src="{{ site.baseurl | append: '/' }}images/appstore.svg" alt="{{ l10n.appstore }}">
             </a>
             {% endif %}
