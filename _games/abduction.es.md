@@ -3,7 +3,7 @@ layout: game
 permalink: /games/abduction
 name: "The Abduction of Oscar Z"
 order: 5
-featured: Ya disponible en iOS
+featured: Ya disponible en iOS y Android
 status: coming-soon
 style: Arcade · Plataformas
 card: /images/abduction/abduction-card@512.png
@@ -18,7 +18,7 @@ screenshots:
     - /images/abduction/02_level.png
     - /images/abduction/03_submarine.png
     - /images/abduction/04_rainy.png
-googleplay: "#"
+googleplay: https://play.google.com/store/apps/details?id=tech.constantwave.abduction
 appstore: https://apps.apple.com/us/app/the-abduction-of-oscar-z/id6739205736
 steamstore: https://store.steampowered.com/app/4446340/The_Abduction_of_Oscar_Z/
 email: info@constantwave.tech
