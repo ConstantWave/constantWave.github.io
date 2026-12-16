@@ -37,14 +37,14 @@ layout: default
   <ul class="stores">
     {% if page.googleplay %}
     <li>
-      <a href="{{ page.googleplay }}" {% if page.googleplay=="#" %}disabled aria-disabled="true" {% endif %}>
+      <a href="{{ page.googleplay }}" {% if page.googleplay=="#" %}disabled aria-disabled="true" {% else %}target="_blank" rel="noopener noreferrer"{% endif %}>
         <img src="{{site.baseurl | append: '/'}}images/googleplay.svg" alt="Download {{ page.name }} on Google Play">
       </a>
     </li>
     {% endif %}
     {% if page.appstore %}
     <li>
-      <a href="{{ page.appstore }}" {% if page.appstore=="#" %}disabled aria-disabled="true" {% endif %}>
+      <a href="{{ page.appstore }}" {% if page.appstore=="#" %}disabled aria-disabled="true" {% else %}target="_blank" rel="noopener noreferrer"{% endif %}>
         <img src="{{site.baseurl | append: '/'}}images/appstore.svg" alt="Download {{ page.name }} on the App Store">
       </a>
     </li>
